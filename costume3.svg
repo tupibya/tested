@@ -1,4 +1,4 @@
-<svg xmlns="http://w3.org" xmlns:xlink="http://w3.org" width="480" height="360" viewBox="0 0 480 360">
+<svg xmlns="http://w3.org/2000/svg" xmlns:xlink="http://w3.org/1999/xlink" width="480" height="360" viewBox="0 0 480 360">
   <defs>
     <!-- 1. 線形グラデーション -->
     <linearGradient id="linearGrad" x1="0%" y1="0%" x2="100%" y2="100%">
