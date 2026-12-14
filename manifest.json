@@ -1,6 +1,6 @@
 {
-  "name": "Testing PWA",
-  "description": "初めてPWA出来たのでテストをしています。\nインストールはしないで下さい。\nしてもいいよ",
+  "name": "Tested PWA",
+  "description": "初めてPWA出来たのでテストをしています。\nインストールは機能がないのでしなくて結構です。",
   "short_name": "Tested",
   "start_url": "/tested/indekkusu",
   "scope": "/tested/indekkusu",
