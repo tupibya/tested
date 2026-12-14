@@ -39,9 +39,9 @@
   <!-- 6. 線のバリエーション（点線・丸端） -->
   <line x1="260" y1="190" x2="420" y2="190" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-dasharray="12, 12" />
 
-  <!-- 7. ベクター内のラスター画像埋め込み（Base64形式の小さな市松模様PNG） -->
+  <!-- 7. ベクター内のラスター画像埋め込み（完全な1x1赤色PNGのBase64データ） -->
   <image x="275" y="215" width="50" height="50" preserveAspectRatio="none"
-         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAADklEQVQI12P4z8DAwMAAAgAB/wH+1wAAAABJRU5ErkJggg==" />
+         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==" />
 
   <!-- 8. テキスト要素（フォント・太字・縁取り） -->
   <text x="240" y="310" font-family="Sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" text-anchor="middle">
