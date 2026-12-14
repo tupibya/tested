@@ -1,50 +1,31 @@
-<svg xmlns="http://w3.org/2000/svg" xmlns:xlink="http://w3.org/1999/xlink" width="480" height="360" viewBox="0 0 480 360">
+<svg xmlns="http://w3.org" width="480" height="360" viewBox="0 0 480 360">
   <defs>
-    <!-- 1. 線形グラデーション -->
-    <linearGradient id="linearGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <!-- 線形グラデーション -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FF5E62" />
       <stop offset="100%" stop-color="#FF9966" />
     </linearGradient>
 
-    <!-- 2. 放射状グラデーション -->
-    <radialGradient id="radialGrad" cx="50%" cy="50%" r="50%" fx="35%" fy="35%">
+    <!-- 放射状グラデーション -->
+    <radialGradient id="ballGrad" cx="50%" cy="50%" r="50%" fx="35%" fy="35%">
       <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="40%" stop-color="#4FACFE" />
-      <stop offset="100%" stop-color="#00F2FE" />
+      <stop offset="100%" stop-color="#4FACFE" />
     </radialGradient>
   </defs>
 
-  <!-- 3. 背景（角丸四角形 + 線形グラデーション） -->
-  <rect x="20" y="20" width="440" height="320" rx="25" ry="25" fill="url(#linearGrad)" stroke="#333333" stroke-width="4" />
+  <!-- 背景の四角形 -->
+  <rect x="40" y="30" width="400" height="300" rx="20" fill="url(#bgGrad)" />
 
-  <!-- 4. グループ化（<g>タグ：Scratch上で1つのグループとして選択可能） -->
-  <g id="character-group" transform="translate(130, 150)">
-    <!-- 放射状グラデーションの円（立体的な球体） -->
-    <circle cx="0" cy="0" r="65" fill="url(#radialGrad)" stroke="#0052D4" stroke-width="3" />
-    
-    <!-- 半透明の図形（opacity / fill-opacity） -->
-    <ellipse cx="0" cy="45" rx="50" ry="15" fill="#000000" fill-opacity="0.25" />
-
-    <!-- 自由曲線パス（<path>による笑顔の口と目） -->
-    <circle cx="-22" cy="-15" r="7" fill="#222222" />
-    <circle cx="22" cy="-15" r="7" fill="#222222" />
-    <path d="M -25 10 Q 0 38 25 10" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" />
+  <!-- グループ化された顔のパーツ -->
+  <g transform="translate(240, 160)">
+    <circle cx="0" cy="0" r="70" fill="url(#ballGrad)" />
+    <circle cx="-22" cy="-15" r="8" fill="#222222" />
+    <circle cx="22" cy="-15" r="8" fill="#222222" />
+    <path d="M -25 15 Q 0 40 25 15" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" />
   </g>
 
-  <!-- 5. 変形（rotateによる回転 + 多角形） -->
-  <polygon points="340,60 355,95 392,98 364,122 373,158 340,139 307,158 316,122 288,98 325,95" 
-           fill="#FFE259" stroke="#FFA751" stroke-width="3" stroke-linejoin="round" 
-           transform="rotate(15, 340, 110)" />
-
-  <!-- 6. 線のバリエーション（点線・丸端） -->
-  <line x1="260" y1="190" x2="420" y2="190" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-dasharray="12, 12" />
-
-  <!-- 7. ベクター内のラスター画像埋め込み（完全な1x1赤色PNGのBase64データ） -->
-  <image x="275" y="215" width="50" height="50" preserveAspectRatio="none"
-         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==" />
-
-  <!-- 8. テキスト要素（フォント・太字・縁取り） -->
-  <text x="240" y="310" font-family="Sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" text-anchor="middle">
-    SCRATCH SVG TEST!
+  <!-- テキスト -->
+  <text x="240" y="290" font-family="Sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    HELLO SCRATCH!
   </text>
 </svg>
