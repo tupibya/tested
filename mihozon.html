@@ -1,0 +1,23 @@
+---
+Permalink:/mihozon
+---
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>タブを閉じる時の確認サンプル</title>
+</head>
+<body>
+  <p>ページ内で何か操作（クリックや文字入力）をした後、タブを閉じてみてください。</p>
+  <input type="text" placeholder="ここに入力してみる">
+
+  <script>
+    window.addEventListener('beforeunload', function (event) {
+      // 標準の仕様に則りデフォルト動作をキャンセル
+      event.preventDefault();
+      // Chromeなど一部のブラウザ向けに空文字を代入（必須）
+      event.returnValue = '';
+    });
+  </script>
+</body>
+</html>
